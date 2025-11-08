@@ -1,0 +1,26 @@
+name = "ROSS"
+uuid = "8f8a2e5b-0d1a-4e3f-9c5d-6e7f8a9b0c1d"
+authors = ["ROSS Contributors"]
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Plots = "91a5bcdd-55d7-5caf-9e0b-520d859cae80"
+Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
+TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+
+[compat]
+julia = "1.6"
+Plots = "1"
+Interpolations = "0.14, 0.15"
+DataFrames = "1"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
